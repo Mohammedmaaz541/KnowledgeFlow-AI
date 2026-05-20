@@ -1,0 +1,67 @@
+# ==========================================
+# 1. CREDENTIALS & SENSITIVE DATA (CRITICAL)
+# ==========================================
+.env
+.aws/
+credentials
+*.pem
+*.pub
+secrets.toml
+
+# ==========================================
+# 2. PYTHON ENVIRONMENT & DEPENDENCIES
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.pytest_cache/
+
+# ==========================================
+# 3. STREAMLIT & WEB TOOLS
+# ==========================================
+.streamlit/config.toml
+# If you use streamlit secrets, ignore them
+.streamlit/secrets.toml
+static/
+
+# ==========================================
+# 4. OS SPECIFIC FILES
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 5. IDE SPECIFIC (VS Code / PyCharm)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# 6. DATA & MODELS (RAG SPECIFIC)
+# ==========================================
+# Ignore local data files or PDF downloads
+data/
+downloads/
+*.csv
+*.json
+!requirements.txt
